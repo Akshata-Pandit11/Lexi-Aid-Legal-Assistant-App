@@ -1,0 +1,26 @@
+# Web framework
+fastapi
+uvicorn
+
+# Streamlit frontend
+streamlit
+streamlit-chat
+
+# Image processing
+Pillow
+
+# OCR
+pytesseract
+
+# PDF processing
+PyMuPDF
+
+# HTTP requests
+requests
+
+# Optional: Data handling (if needed)
+pandas
+numpy
+
+# Optional: Environment variables for local testing
+python-dotenv
